@@ -1,0 +1,42 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+.python-version
+
+# Environment
+.env
+.env.local
+*.env
+config.py  # если там токены!
+
+# Logs
+*.log
+logs/
+log/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (если будете добавлять)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temp files
+temp/
+tmp/

@@ -1,0 +1,15 @@
+my_bot/
+├── handlers/          # Обработчики сообщений
+│   ├── commands.py    # /start, /help
+│   ├── callbacks.py   # Инлайн-кнопки
+│   └── states.py      # FSM-сценарии
+├── keyboards/         # Клавиатуры
+│   └── main_menu.py
+├── middlewares/       # Промежуточное ПО
+│   └── throttling.py  # Защита от спама
+├── services/          # Внешние сервисы (API, БД)
+│   └── openrouter.py  # Интеграция с ИИ
+├── config.py          # Настройки (токены, пути)
+└── main.py           # Точка входа
+
+запуск проекта: python main.py
